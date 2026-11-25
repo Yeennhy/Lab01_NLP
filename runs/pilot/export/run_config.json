@@ -1,0 +1,698 @@
+{
+  "glm": {
+    "assets": [
+      {
+        "files": [
+          {
+            "name": "chat_template.jinja",
+            "size": 4606
+          },
+          {
+            "name": "config.json",
+            "size": 1737
+          },
+          {
+            "name": "generation_config.json",
+            "size": 165
+          },
+          {
+            "name": "model.safetensors",
+            "size": 2650579464
+          },
+          {
+            "name": "preprocessor_config.json",
+            "size": 367
+          },
+          {
+            "name": "processor_config.json",
+            "size": 1334
+          },
+          {
+            "name": "tokenizer.json",
+            "size": 6838609
+          },
+          {
+            "name": "tokenizer_config.json",
+            "size": 1138
+          }
+        ],
+        "repo": "zai-org/GLM-OCR",
+        "revision": "2e85a62840ccac27daa451df36c736c4636b8628"
+      }
+    ],
+    "checkpoint_bytes": 2657427420,
+    "code_sha256": "bb17c542d7fa03b1559af49956a89ce607d77226c1a76e40a553e0bf40e25a5e",
+    "cpu_threads": 4,
+    "dataset": "kpurkayastha/OPRB",
+    "dataset_revision": "c7ab9fdf2bf33f297bba62e4842d3e5094d11ec2",
+    "device": "cuda",
+    "hardware": "Tesla T4",
+    "inference_only": true,
+    "max_pixels": 1003520,
+    "max_tokens": 2048,
+    "model": {
+      "assets": [
+        {
+          "files": [
+            "*.safetensors",
+            "*.json",
+            "*.jinja",
+            "*.txt",
+            "*.model"
+          ],
+          "repo": "zai-org/GLM-OCR"
+        }
+      ],
+      "backend": "glm",
+      "name": "GLM-OCR",
+      "prompt": "Text Recognition:",
+      "size": "0.9B"
+    },
+    "model_id": "glm",
+    "packages": {
+      "paddleocr": "3.7.0",
+      "paddlex": "3.7.2",
+      "pillow": "12.0.0",
+      "rapidfuzz": "3.14.6",
+      "torch": "2.14.1+cu130",
+      "torchvision": "0.29.1+cu130",
+      "transformers": "5.17.0"
+    },
+    "page_ids": [
+      "nontext/Black_Ink__0p5pct__1.tar_1401.0052.gz_bigmainarxiv_9_ori",
+      "nontext/Black_Ink__0p5pct__1.tar_1401.0545.gz_ms_13_ori",
+      "nontext/Black_Ink__0p5pct__1.tar_1501.00511.gz_ksz_bubbles_21_ori",
+      "nontext/Black_Ink__1p0pct__10.tar_1401.6033.gz_unlocbox-note-006_10_ori",
+      "nontext/Black_Ink__1p0pct__10.tar_1401.6318.gz_article-v6.Jan.14_17_ori",
+      "nontext/Black_Ink__1p0pct__10.tar_1401.6441.gz_BF-vacuum-ArXiv_4_ori",
+      "nontext/Black_Ink__2p0pct__10.tar_1801.03991.gz_arxiv_10_ori",
+      "nontext/Black_Ink__2p0pct__100.tar_1506.08771.gz_EYM-jhep-final_10_ori",
+      "nontext/Black_Ink__2p0pct__100.tar_1605.09341.gz_KZ_scaling_final5_7_ori",
+      "nontext/Sim__11.tar_1801.04315.gz_free-choice-markings_4_ori",
+      "nontext/Sim__110.tar_1507.04314.gz_main_6_ori",
+      "nontext/Sim__110.tar_1507.04624.gz_grabowarxiv_10_ori",
+      "nontext/Through_Dust__0p5pct__105.tar_1804.06271.gz_Paper_KR_Brinkman_March18_18_ori",
+      "nontext/Through_Dust__0p5pct__105.tar_1804.06271.gz_Paper_KR_Brinkman_March18_21_ori",
+      "nontext/Through_Dust__0p5pct__105.tar_1804.06417.gz_ms_accepted_5_ori",
+      "nontext/Through_Dust__1p0pct__106.tar_1804.06601.gz_gthtwo20180418a_2_ori",
+      "nontext/Through_Dust__1p0pct__106.tar_1804.06620.gz_Makepaper_13_ori",
+      "nontext/Through_Dust__1p0pct__107.tar_1408.5362.gz_CRES_PRL_2014_revised_4_ori",
+      "nontext/Through_Dust__2p0pct__107.tar_1507.03211.gz_poschl_v7b_8_ori",
+      "nontext/Through_Dust__2p0pct__108.tar_1408.5575.gz_EPLarxiv_2_ori",
+      "nontext/Through_Dust__2p0pct__108.tar_1408.5816.gz_epsFinal_9_ori",
+      "nontext/Through_Stamp__110.tar_1804.08141.gz_hz_nnlops_20_ori",
+      "nontext/Through_Stamp__111.tar_1507.04885.gz_Barrier29Sep16_10_ori",
+      "nontext/Through_Stamp__111.tar_1507.05060.gz_ReturnCurrents_5_ori",
+      "nontext/White_Burnt__0p5pct__100.tar_1804.04141.gz_sfh_7_ori",
+      "nontext/White_Burnt__0p5pct__101.tar_1408.2075.gz_interpretvdWDF_1_ori",
+      "nontext/White_Burnt__0p5pct__101.tar_1506.09054.gz_reweightedl1REV_11_ori",
+      "nontext/White_Burnt__1p0pct__101.tar_1804.04736.gz_main_adaptivity_7_ori",
+      "nontext/White_Burnt__1p0pct__102.tar_1408.2701.gz_RMP_arxiv_2_20_ori",
+      "nontext/White_Burnt__1p0pct__102.tar_1507.00121.gz_paper_5_ori",
+      "nontext/White_Burnt__2p0pct__102.tar_1507.00504.gz_OTPAMI_6_ori",
+      "nontext/White_Burnt__2p0pct__102.tar_1606.00285.gz_robocup-symposium-2016_10_ori",
+      "nontext/White_Burnt__2p0pct__103.tar_1507.00767.gz_trgmc_10_ori",
+      "nontext/White_Whitener__0p5pct__103.tar_1705.05407.gz_hakim-juno-Vlasov-Maxwell_34_ori",
+      "nontext/White_Whitener__0p5pct__103.tar_1705.05513.gz_webrepsarxiv_7_ori",
+      "nontext/White_Whitener__0p5pct__103.tar_1804.05210.gz_MagnetoHydro14moment_2018_v10_14_ori",
+      "nontext/White_Whitener__1p0pct__104.tar_1507.01402.gz_arxiv_submit_Jul15_7_ori",
+      "nontext/White_Whitener__1p0pct__104.tar_1507.01610.gz_OU_current3__16_ori",
+      "nontext/White_Whitener__1p0pct__104.tar_1606.00977.gz_ms_2_ori",
+      "nontext/White_Whitener__2p0pct__105.tar_1408.4318.gz_prdlambda_13_ori",
+      "nontext/White_Whitener__2p0pct__105.tar_1408.4340.gz_lyman-jcap_6_ori",
+      "nontext/White_Whitener__2p0pct__105.tar_1606.01307.gz_writeup_12_ori",
+      "text/Black_Ink__0p5pct__1.tar_1401.0376.gz__arXiv_representative_15_ori",
+      "text/Black_Ink__0p5pct__1.tar_1601.00063.gz_ExpDecayAnosov3Dim_Resubmit__30_ori",
+      "text/Black_Ink__0p5pct__1.tar_1601.00101.gz_geometric_properties-JTOPv2_10_ori",
+      "text/Black_Ink__1p0pct__1.tar_1801.00272.gz_evap_bh_gp_6_ori",
+      "text/Black_Ink__1p0pct__10.tar_1401.6508.gz_spdy_tr_14_ori",
+      "text/Black_Ink__1p0pct__10.tar_1701.04052.gz_ietcom_2017_5_ori",
+      "text/Black_Ink__2p0pct__10.tar_1801.03968.gz_arxivSubmission_43_ori",
+      "text/Black_Ink__2p0pct__100.tar_1506.08571.gz_refinement20150628mb_63_ori",
+      "text/Black_Ink__2p0pct__100.tar_1506.08766.gz_QFG_JST_26_ori",
+      "text/Sim__110.tar_1408.6835.gz_nonsimplylaced_revised_2_ori",
+      "text/Sim__110.tar_1606.03844.gz_llda_arxiv_v3_9_ori",
+      "text/Sim__110.tar_1705.08221.gz_pozzi17_4_ori",
+      "text/Through_Dust__0p5pct__105.tar_1804.06376.gz_HD-instanton_15_ori",
+      "text/Through_Dust__0p5pct__106.tar_1507.02350.gz_planar-nocom_20_ori",
+      "text/Through_Dust__0p5pct__106.tar_1606.02149.gz_singlino_2_ori",
+      "text/Through_Dust__1p0pct__107.tar_1408.5259.gz_geo_sli_110922_grqc_3_ori",
+      "text/Through_Dust__1p0pct__107.tar_1507.03028.gz_fbc3_8_ori",
+      "text/Through_Dust__1p0pct__107.tar_1507.03063.gz_ic-experiment-design-2015_17_ori",
+      "text/Through_Dust__2p0pct__107.tar_1606.02209.gz_bhq_irred_oseledets_2017_13_ori",
+      "text/Through_Dust__2p0pct__107.tar_1606.02629.gz_PRST-ECLASSgender-v9_7_ori",
+      "text/Through_Dust__2p0pct__108.tar_1408.5773.gz_ahepFinal_21_ori",
+      "text/Through_Stamp__110.tar_1705.08343.gz_nonzerocoeff_21_ori",
+      "text/Through_Stamp__110.tar_1804.08157.gz_Hybrid_29_ori",
+      "text/Through_Stamp__111.tar_1409.0578.gz_SLF3.0_18_ori",
+      "text/White_Burnt__0p5pct__100.tar_1705.04102.gz_Paper_arXiv_4_ori",
+      "text/White_Burnt__0p5pct__100.tar_1804.04350.gz_singleshockdec_27_ori",
+      "text/White_Burnt__0p5pct__101.tar_1408.1804.gz_ttsliverv6_3_ori",
+      "text/White_Burnt__1p0pct__101.tar_1705.04564.gz_LatOpenLMCS1_18_ori",
+      "text/White_Burnt__1p0pct__101.tar_1804.04777.gz_Survey_of_BF_0312_19_ori",
+      "text/White_Burnt__1p0pct__102.tar_1408.2666.gz_rel_Landau_damping_v2_24_ori",
+      "text/White_Burnt__2p0pct__102.tar_1804.04872.gz_SHB_11_ori",
+      "text/White_Burnt__2p0pct__102.tar_1804.05082.gz_main_1_ori",
+      "text/White_Burnt__2p0pct__103.tar_1507.00644.gz_cmm-arxiv_3_ori",
+      "text/White_Whitener__0p5pct__103.tar_1606.00648.gz_cosine_space_12_ori",
+      "text/White_Whitener__0p5pct__103.tar_1705.05587.gz_Draft_coordination_noisy_channel_bib_4_ori",
+      "text/White_Whitener__0p5pct__103.tar_1705.05618.gz_HPFR_28_ori",
+      "text/White_Whitener__1p0pct__104.tar_1507.01565.gz_Maximum_points_v3_7_ori",
+      "text/White_Whitener__1p0pct__104.tar_1606.00924.gz_CIMP-D-15-00804R2_29_ori",
+      "text/White_Whitener__1p0pct__104.tar_1804.06046.gz_ms_GRB140629A_180409_6_ori",
+      "text/White_Whitener__2p0pct__105.tar_1408.4319.gz_HLS-Crelle_Final_arxiv_12_ori",
+      "text/White_Whitener__2p0pct__105.tar_1507.01868.gz_revision1_6_ori",
+      "text/White_Whitener__2p0pct__105.tar_1804.06097.gz_num_p_t,x__0_ori"
+    ],
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "precision": "BF16",
+    "python": "3.13.16",
+    "qwen_nf4": false,
+    "seed": 42,
+    "selection": "pilot",
+    "split": "test"
+  },
+  "pp5-mobile": {
+    "assets": [
+      {
+        "files": [
+          {
+            "name": "inference.onnx",
+            "size": 4826518
+          },
+          {
+            "name": "inference.yml",
+            "size": 903
+          }
+        ],
+        "repo": "PaddlePaddle/PP-OCRv5_mobile_det_onnx",
+        "revision": "e6f4fa85f00e168c862bc462aebca69eef9b3d3d"
+      },
+      {
+        "files": [
+          {
+            "name": "inference.onnx",
+            "size": 16534782
+          },
+          {
+            "name": "inference.yml",
+            "size": 148345
+          }
+        ],
+        "repo": "PaddlePaddle/PP-OCRv5_mobile_rec_onnx",
+        "revision": "ed152b8b495f84de93cda5709d768548a9127622"
+      }
+    ],
+    "checkpoint_bytes": 21510548,
+    "code_sha256": "bb17c542d7fa03b1559af49956a89ce607d77226c1a76e40a553e0bf40e25a5e",
+    "cpu_threads": 4,
+    "dataset": "kpurkayastha/OPRB",
+    "dataset_revision": "c7ab9fdf2bf33f297bba62e4842d3e5094d11ec2",
+    "device": "cpu",
+    "hardware": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+    "inference_only": true,
+    "max_pixels": 1003520,
+    "max_tokens": 2048,
+    "model": {
+      "assets": [
+        {
+          "files": [
+            "inference.onnx",
+            "inference.yml"
+          ],
+          "repo": "PaddlePaddle/PP-OCRv5_mobile_det_onnx"
+        },
+        {
+          "files": [
+            "inference.onnx",
+            "inference.yml"
+          ],
+          "repo": "PaddlePaddle/PP-OCRv5_mobile_rec_onnx"
+        }
+      ],
+      "backend": "paddle",
+      "name": "PP-OCRv5 Mobile",
+      "prompt": null,
+      "size": "Mobile"
+    },
+    "model_id": "pp5-mobile",
+    "packages": {
+      "onnxruntime": "1.32.0",
+      "paddleocr": "3.7.0",
+      "paddlepaddle": "3.3.1",
+      "paddlex": "3.7.2",
+      "pillow": "12.0.0",
+      "rapidfuzz": "3.14.6",
+      "torch": "2.12.0+cpu",
+      "torchvision": "0.27.0+cpu",
+      "transformers": "5.17.0"
+    },
+    "page_ids": [
+      "nontext/Black_Ink__0p5pct__1.tar_1401.0052.gz_bigmainarxiv_9_ori",
+      "nontext/Black_Ink__0p5pct__1.tar_1401.0545.gz_ms_13_ori",
+      "nontext/Black_Ink__0p5pct__1.tar_1501.00511.gz_ksz_bubbles_21_ori",
+      "nontext/Black_Ink__1p0pct__10.tar_1401.6033.gz_unlocbox-note-006_10_ori",
+      "nontext/Black_Ink__1p0pct__10.tar_1401.6318.gz_article-v6.Jan.14_17_ori",
+      "nontext/Black_Ink__1p0pct__10.tar_1401.6441.gz_BF-vacuum-ArXiv_4_ori",
+      "nontext/Black_Ink__2p0pct__10.tar_1801.03991.gz_arxiv_10_ori",
+      "nontext/Black_Ink__2p0pct__100.tar_1506.08771.gz_EYM-jhep-final_10_ori",
+      "nontext/Black_Ink__2p0pct__100.tar_1605.09341.gz_KZ_scaling_final5_7_ori",
+      "nontext/Sim__11.tar_1801.04315.gz_free-choice-markings_4_ori",
+      "nontext/Sim__110.tar_1507.04314.gz_main_6_ori",
+      "nontext/Sim__110.tar_1507.04624.gz_grabowarxiv_10_ori",
+      "nontext/Through_Dust__0p5pct__105.tar_1804.06271.gz_Paper_KR_Brinkman_March18_18_ori",
+      "nontext/Through_Dust__0p5pct__105.tar_1804.06271.gz_Paper_KR_Brinkman_March18_21_ori",
+      "nontext/Through_Dust__0p5pct__105.tar_1804.06417.gz_ms_accepted_5_ori",
+      "nontext/Through_Dust__1p0pct__106.tar_1804.06601.gz_gthtwo20180418a_2_ori",
+      "nontext/Through_Dust__1p0pct__106.tar_1804.06620.gz_Makepaper_13_ori",
+      "nontext/Through_Dust__1p0pct__107.tar_1408.5362.gz_CRES_PRL_2014_revised_4_ori",
+      "nontext/Through_Dust__2p0pct__107.tar_1507.03211.gz_poschl_v7b_8_ori",
+      "nontext/Through_Dust__2p0pct__108.tar_1408.5575.gz_EPLarxiv_2_ori",
+      "nontext/Through_Dust__2p0pct__108.tar_1408.5816.gz_epsFinal_9_ori",
+      "nontext/Through_Stamp__110.tar_1804.08141.gz_hz_nnlops_20_ori",
+      "nontext/Through_Stamp__111.tar_1507.04885.gz_Barrier29Sep16_10_ori",
+      "nontext/Through_Stamp__111.tar_1507.05060.gz_ReturnCurrents_5_ori",
+      "nontext/White_Burnt__0p5pct__100.tar_1804.04141.gz_sfh_7_ori",
+      "nontext/White_Burnt__0p5pct__101.tar_1408.2075.gz_interpretvdWDF_1_ori",
+      "nontext/White_Burnt__0p5pct__101.tar_1506.09054.gz_reweightedl1REV_11_ori",
+      "nontext/White_Burnt__1p0pct__101.tar_1804.04736.gz_main_adaptivity_7_ori",
+      "nontext/White_Burnt__1p0pct__102.tar_1408.2701.gz_RMP_arxiv_2_20_ori",
+      "nontext/White_Burnt__1p0pct__102.tar_1507.00121.gz_paper_5_ori",
+      "nontext/White_Burnt__2p0pct__102.tar_1507.00504.gz_OTPAMI_6_ori",
+      "nontext/White_Burnt__2p0pct__102.tar_1606.00285.gz_robocup-symposium-2016_10_ori",
+      "nontext/White_Burnt__2p0pct__103.tar_1507.00767.gz_trgmc_10_ori",
+      "nontext/White_Whitener__0p5pct__103.tar_1705.05407.gz_hakim-juno-Vlasov-Maxwell_34_ori",
+      "nontext/White_Whitener__0p5pct__103.tar_1705.05513.gz_webrepsarxiv_7_ori",
+      "nontext/White_Whitener__0p5pct__103.tar_1804.05210.gz_MagnetoHydro14moment_2018_v10_14_ori",
+      "nontext/White_Whitener__1p0pct__104.tar_1507.01402.gz_arxiv_submit_Jul15_7_ori",
+      "nontext/White_Whitener__1p0pct__104.tar_1507.01610.gz_OU_current3__16_ori",
+      "nontext/White_Whitener__1p0pct__104.tar_1606.00977.gz_ms_2_ori",
+      "nontext/White_Whitener__2p0pct__105.tar_1408.4318.gz_prdlambda_13_ori",
+      "nontext/White_Whitener__2p0pct__105.tar_1408.4340.gz_lyman-jcap_6_ori",
+      "nontext/White_Whitener__2p0pct__105.tar_1606.01307.gz_writeup_12_ori",
+      "text/Black_Ink__0p5pct__1.tar_1401.0376.gz__arXiv_representative_15_ori",
+      "text/Black_Ink__0p5pct__1.tar_1601.00063.gz_ExpDecayAnosov3Dim_Resubmit__30_ori",
+      "text/Black_Ink__0p5pct__1.tar_1601.00101.gz_geometric_properties-JTOPv2_10_ori",
+      "text/Black_Ink__1p0pct__1.tar_1801.00272.gz_evap_bh_gp_6_ori",
+      "text/Black_Ink__1p0pct__10.tar_1401.6508.gz_spdy_tr_14_ori",
+      "text/Black_Ink__1p0pct__10.tar_1701.04052.gz_ietcom_2017_5_ori",
+      "text/Black_Ink__2p0pct__10.tar_1801.03968.gz_arxivSubmission_43_ori",
+      "text/Black_Ink__2p0pct__100.tar_1506.08571.gz_refinement20150628mb_63_ori",
+      "text/Black_Ink__2p0pct__100.tar_1506.08766.gz_QFG_JST_26_ori",
+      "text/Sim__110.tar_1408.6835.gz_nonsimplylaced_revised_2_ori",
+      "text/Sim__110.tar_1606.03844.gz_llda_arxiv_v3_9_ori",
+      "text/Sim__110.tar_1705.08221.gz_pozzi17_4_ori",
+      "text/Through_Dust__0p5pct__105.tar_1804.06376.gz_HD-instanton_15_ori",
+      "text/Through_Dust__0p5pct__106.tar_1507.02350.gz_planar-nocom_20_ori",
+      "text/Through_Dust__0p5pct__106.tar_1606.02149.gz_singlino_2_ori",
+      "text/Through_Dust__1p0pct__107.tar_1408.5259.gz_geo_sli_110922_grqc_3_ori",
+      "text/Through_Dust__1p0pct__107.tar_1507.03028.gz_fbc3_8_ori",
+      "text/Through_Dust__1p0pct__107.tar_1507.03063.gz_ic-experiment-design-2015_17_ori",
+      "text/Through_Dust__2p0pct__107.tar_1606.02209.gz_bhq_irred_oseledets_2017_13_ori",
+      "text/Through_Dust__2p0pct__107.tar_1606.02629.gz_PRST-ECLASSgender-v9_7_ori",
+      "text/Through_Dust__2p0pct__108.tar_1408.5773.gz_ahepFinal_21_ori",
+      "text/Through_Stamp__110.tar_1705.08343.gz_nonzerocoeff_21_ori",
+      "text/Through_Stamp__110.tar_1804.08157.gz_Hybrid_29_ori",
+      "text/Through_Stamp__111.tar_1409.0578.gz_SLF3.0_18_ori",
+      "text/White_Burnt__0p5pct__100.tar_1705.04102.gz_Paper_arXiv_4_ori",
+      "text/White_Burnt__0p5pct__100.tar_1804.04350.gz_singleshockdec_27_ori",
+      "text/White_Burnt__0p5pct__101.tar_1408.1804.gz_ttsliverv6_3_ori",
+      "text/White_Burnt__1p0pct__101.tar_1705.04564.gz_LatOpenLMCS1_18_ori",
+      "text/White_Burnt__1p0pct__101.tar_1804.04777.gz_Survey_of_BF_0312_19_ori",
+      "text/White_Burnt__1p0pct__102.tar_1408.2666.gz_rel_Landau_damping_v2_24_ori",
+      "text/White_Burnt__2p0pct__102.tar_1804.04872.gz_SHB_11_ori",
+      "text/White_Burnt__2p0pct__102.tar_1804.05082.gz_main_1_ori",
+      "text/White_Burnt__2p0pct__103.tar_1507.00644.gz_cmm-arxiv_3_ori",
+      "text/White_Whitener__0p5pct__103.tar_1606.00648.gz_cosine_space_12_ori",
+      "text/White_Whitener__0p5pct__103.tar_1705.05587.gz_Draft_coordination_noisy_channel_bib_4_ori",
+      "text/White_Whitener__0p5pct__103.tar_1705.05618.gz_HPFR_28_ori",
+      "text/White_Whitener__1p0pct__104.tar_1507.01565.gz_Maximum_points_v3_7_ori",
+      "text/White_Whitener__1p0pct__104.tar_1606.00924.gz_CIMP-D-15-00804R2_29_ori",
+      "text/White_Whitener__1p0pct__104.tar_1804.06046.gz_ms_GRB140629A_180409_6_ori",
+      "text/White_Whitener__2p0pct__105.tar_1408.4319.gz_HLS-Crelle_Final_arxiv_12_ori",
+      "text/White_Whitener__2p0pct__105.tar_1507.01868.gz_revision1_6_ori",
+      "text/White_Whitener__2p0pct__105.tar_1804.06097.gz_num_p_t,x__0_ori"
+    ],
+    "platform": "Windows-11-10.0.26200-SP0",
+    "precision": "FP32",
+    "python": "3.13.5",
+    "qwen_nf4": false,
+    "seed": 42,
+    "selection": "pilot",
+    "split": "test"
+  },
+  "pp6-small": {
+    "assets": [
+      {
+        "files": [
+          {
+            "name": "inference.onnx",
+            "size": 9880512
+          },
+          {
+            "name": "inference.yml",
+            "size": 885
+          }
+        ],
+        "repo": "PaddlePaddle/PP-OCRv6_small_det_onnx",
+        "revision": "28fe5895c24fd108c19eb3e8479f4ab385fbfc62"
+      },
+      {
+        "files": [
+          {
+            "name": "inference.onnx",
+            "size": 21159378
+          },
+          {
+            "name": "inference.yml",
+            "size": 150579
+          }
+        ],
+        "repo": "PaddlePaddle/PP-OCRv6_small_rec_onnx",
+        "revision": "b8f84f0b80c529de40b4fbb3544b84fa7233a513"
+      }
+    ],
+    "checkpoint_bytes": 31191354,
+    "code_sha256": "bb17c542d7fa03b1559af49956a89ce607d77226c1a76e40a553e0bf40e25a5e",
+    "cpu_threads": 4,
+    "dataset": "kpurkayastha/OPRB",
+    "dataset_revision": "c7ab9fdf2bf33f297bba62e4842d3e5094d11ec2",
+    "device": "cpu",
+    "hardware": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+    "inference_only": true,
+    "max_pixels": 1003520,
+    "max_tokens": 2048,
+    "model": {
+      "assets": [
+        {
+          "files": [
+            "inference.onnx",
+            "inference.yml"
+          ],
+          "repo": "PaddlePaddle/PP-OCRv6_small_det_onnx"
+        },
+        {
+          "files": [
+            "inference.onnx",
+            "inference.yml"
+          ],
+          "repo": "PaddlePaddle/PP-OCRv6_small_rec_onnx"
+        }
+      ],
+      "backend": "paddle",
+      "name": "PP-OCRv6 Small",
+      "prompt": null,
+      "size": "7.7M"
+    },
+    "model_id": "pp6-small",
+    "packages": {
+      "onnxruntime": "1.32.0",
+      "paddleocr": "3.7.0",
+      "paddlepaddle": "3.3.1",
+      "paddlex": "3.7.2",
+      "pillow": "12.0.0",
+      "rapidfuzz": "3.14.6",
+      "torch": "2.12.0+cpu",
+      "torchvision": "0.27.0+cpu",
+      "transformers": "5.17.0"
+    },
+    "page_ids": [
+      "nontext/Black_Ink__0p5pct__1.tar_1401.0052.gz_bigmainarxiv_9_ori",
+      "nontext/Black_Ink__0p5pct__1.tar_1401.0545.gz_ms_13_ori",
+      "nontext/Black_Ink__0p5pct__1.tar_1501.00511.gz_ksz_bubbles_21_ori",
+      "nontext/Black_Ink__1p0pct__10.tar_1401.6033.gz_unlocbox-note-006_10_ori",
+      "nontext/Black_Ink__1p0pct__10.tar_1401.6318.gz_article-v6.Jan.14_17_ori",
+      "nontext/Black_Ink__1p0pct__10.tar_1401.6441.gz_BF-vacuum-ArXiv_4_ori",
+      "nontext/Black_Ink__2p0pct__10.tar_1801.03991.gz_arxiv_10_ori",
+      "nontext/Black_Ink__2p0pct__100.tar_1506.08771.gz_EYM-jhep-final_10_ori",
+      "nontext/Black_Ink__2p0pct__100.tar_1605.09341.gz_KZ_scaling_final5_7_ori",
+      "nontext/Sim__11.tar_1801.04315.gz_free-choice-markings_4_ori",
+      "nontext/Sim__110.tar_1507.04314.gz_main_6_ori",
+      "nontext/Sim__110.tar_1507.04624.gz_grabowarxiv_10_ori",
+      "nontext/Through_Dust__0p5pct__105.tar_1804.06271.gz_Paper_KR_Brinkman_March18_18_ori",
+      "nontext/Through_Dust__0p5pct__105.tar_1804.06271.gz_Paper_KR_Brinkman_March18_21_ori",
+      "nontext/Through_Dust__0p5pct__105.tar_1804.06417.gz_ms_accepted_5_ori",
+      "nontext/Through_Dust__1p0pct__106.tar_1804.06601.gz_gthtwo20180418a_2_ori",
+      "nontext/Through_Dust__1p0pct__106.tar_1804.06620.gz_Makepaper_13_ori",
+      "nontext/Through_Dust__1p0pct__107.tar_1408.5362.gz_CRES_PRL_2014_revised_4_ori",
+      "nontext/Through_Dust__2p0pct__107.tar_1507.03211.gz_poschl_v7b_8_ori",
+      "nontext/Through_Dust__2p0pct__108.tar_1408.5575.gz_EPLarxiv_2_ori",
+      "nontext/Through_Dust__2p0pct__108.tar_1408.5816.gz_epsFinal_9_ori",
+      "nontext/Through_Stamp__110.tar_1804.08141.gz_hz_nnlops_20_ori",
+      "nontext/Through_Stamp__111.tar_1507.04885.gz_Barrier29Sep16_10_ori",
+      "nontext/Through_Stamp__111.tar_1507.05060.gz_ReturnCurrents_5_ori",
+      "nontext/White_Burnt__0p5pct__100.tar_1804.04141.gz_sfh_7_ori",
+      "nontext/White_Burnt__0p5pct__101.tar_1408.2075.gz_interpretvdWDF_1_ori",
+      "nontext/White_Burnt__0p5pct__101.tar_1506.09054.gz_reweightedl1REV_11_ori",
+      "nontext/White_Burnt__1p0pct__101.tar_1804.04736.gz_main_adaptivity_7_ori",
+      "nontext/White_Burnt__1p0pct__102.tar_1408.2701.gz_RMP_arxiv_2_20_ori",
+      "nontext/White_Burnt__1p0pct__102.tar_1507.00121.gz_paper_5_ori",
+      "nontext/White_Burnt__2p0pct__102.tar_1507.00504.gz_OTPAMI_6_ori",
+      "nontext/White_Burnt__2p0pct__102.tar_1606.00285.gz_robocup-symposium-2016_10_ori",
+      "nontext/White_Burnt__2p0pct__103.tar_1507.00767.gz_trgmc_10_ori",
+      "nontext/White_Whitener__0p5pct__103.tar_1705.05407.gz_hakim-juno-Vlasov-Maxwell_34_ori",
+      "nontext/White_Whitener__0p5pct__103.tar_1705.05513.gz_webrepsarxiv_7_ori",
+      "nontext/White_Whitener__0p5pct__103.tar_1804.05210.gz_MagnetoHydro14moment_2018_v10_14_ori",
+      "nontext/White_Whitener__1p0pct__104.tar_1507.01402.gz_arxiv_submit_Jul15_7_ori",
+      "nontext/White_Whitener__1p0pct__104.tar_1507.01610.gz_OU_current3__16_ori",
+      "nontext/White_Whitener__1p0pct__104.tar_1606.00977.gz_ms_2_ori",
+      "nontext/White_Whitener__2p0pct__105.tar_1408.4318.gz_prdlambda_13_ori",
+      "nontext/White_Whitener__2p0pct__105.tar_1408.4340.gz_lyman-jcap_6_ori",
+      "nontext/White_Whitener__2p0pct__105.tar_1606.01307.gz_writeup_12_ori",
+      "text/Black_Ink__0p5pct__1.tar_1401.0376.gz__arXiv_representative_15_ori",
+      "text/Black_Ink__0p5pct__1.tar_1601.00063.gz_ExpDecayAnosov3Dim_Resubmit__30_ori",
+      "text/Black_Ink__0p5pct__1.tar_1601.00101.gz_geometric_properties-JTOPv2_10_ori",
+      "text/Black_Ink__1p0pct__1.tar_1801.00272.gz_evap_bh_gp_6_ori",
+      "text/Black_Ink__1p0pct__10.tar_1401.6508.gz_spdy_tr_14_ori",
+      "text/Black_Ink__1p0pct__10.tar_1701.04052.gz_ietcom_2017_5_ori",
+      "text/Black_Ink__2p0pct__10.tar_1801.03968.gz_arxivSubmission_43_ori",
+      "text/Black_Ink__2p0pct__100.tar_1506.08571.gz_refinement20150628mb_63_ori",
+      "text/Black_Ink__2p0pct__100.tar_1506.08766.gz_QFG_JST_26_ori",
+      "text/Sim__110.tar_1408.6835.gz_nonsimplylaced_revised_2_ori",
+      "text/Sim__110.tar_1606.03844.gz_llda_arxiv_v3_9_ori",
+      "text/Sim__110.tar_1705.08221.gz_pozzi17_4_ori",
+      "text/Through_Dust__0p5pct__105.tar_1804.06376.gz_HD-instanton_15_ori",
+      "text/Through_Dust__0p5pct__106.tar_1507.02350.gz_planar-nocom_20_ori",
+      "text/Through_Dust__0p5pct__106.tar_1606.02149.gz_singlino_2_ori",
+      "text/Through_Dust__1p0pct__107.tar_1408.5259.gz_geo_sli_110922_grqc_3_ori",
+      "text/Through_Dust__1p0pct__107.tar_1507.03028.gz_fbc3_8_ori",
+      "text/Through_Dust__1p0pct__107.tar_1507.03063.gz_ic-experiment-design-2015_17_ori",
+      "text/Through_Dust__2p0pct__107.tar_1606.02209.gz_bhq_irred_oseledets_2017_13_ori",
+      "text/Through_Dust__2p0pct__107.tar_1606.02629.gz_PRST-ECLASSgender-v9_7_ori",
+      "text/Through_Dust__2p0pct__108.tar_1408.5773.gz_ahepFinal_21_ori",
+      "text/Through_Stamp__110.tar_1705.08343.gz_nonzerocoeff_21_ori",
+      "text/Through_Stamp__110.tar_1804.08157.gz_Hybrid_29_ori",
+      "text/Through_Stamp__111.tar_1409.0578.gz_SLF3.0_18_ori",
+      "text/White_Burnt__0p5pct__100.tar_1705.04102.gz_Paper_arXiv_4_ori",
+      "text/White_Burnt__0p5pct__100.tar_1804.04350.gz_singleshockdec_27_ori",
+      "text/White_Burnt__0p5pct__101.tar_1408.1804.gz_ttsliverv6_3_ori",
+      "text/White_Burnt__1p0pct__101.tar_1705.04564.gz_LatOpenLMCS1_18_ori",
+      "text/White_Burnt__1p0pct__101.tar_1804.04777.gz_Survey_of_BF_0312_19_ori",
+      "text/White_Burnt__1p0pct__102.tar_1408.2666.gz_rel_Landau_damping_v2_24_ori",
+      "text/White_Burnt__2p0pct__102.tar_1804.04872.gz_SHB_11_ori",
+      "text/White_Burnt__2p0pct__102.tar_1804.05082.gz_main_1_ori",
+      "text/White_Burnt__2p0pct__103.tar_1507.00644.gz_cmm-arxiv_3_ori",
+      "text/White_Whitener__0p5pct__103.tar_1606.00648.gz_cosine_space_12_ori",
+      "text/White_Whitener__0p5pct__103.tar_1705.05587.gz_Draft_coordination_noisy_channel_bib_4_ori",
+      "text/White_Whitener__0p5pct__103.tar_1705.05618.gz_HPFR_28_ori",
+      "text/White_Whitener__1p0pct__104.tar_1507.01565.gz_Maximum_points_v3_7_ori",
+      "text/White_Whitener__1p0pct__104.tar_1606.00924.gz_CIMP-D-15-00804R2_29_ori",
+      "text/White_Whitener__1p0pct__104.tar_1804.06046.gz_ms_GRB140629A_180409_6_ori",
+      "text/White_Whitener__2p0pct__105.tar_1408.4319.gz_HLS-Crelle_Final_arxiv_12_ori",
+      "text/White_Whitener__2p0pct__105.tar_1507.01868.gz_revision1_6_ori",
+      "text/White_Whitener__2p0pct__105.tar_1804.06097.gz_num_p_t,x__0_ori"
+    ],
+    "platform": "Windows-11-10.0.26200-SP0",
+    "precision": "FP32",
+    "python": "3.13.5",
+    "qwen_nf4": false,
+    "seed": 42,
+    "selection": "pilot",
+    "split": "test"
+  },
+  "qwen25": {
+    "assets": [
+      {
+        "files": [
+          {
+            "name": "chat_template.json",
+            "size": 1050
+          },
+          {
+            "name": "config.json",
+            "size": 1373
+          },
+          {
+            "name": "generation_config.json",
+            "size": 216
+          },
+          {
+            "name": "merges.txt",
+            "size": 1671839
+          },
+          {
+            "name": "model-00001-of-00002.safetensors",
+            "size": 3982649232
+          },
+          {
+            "name": "model-00002-of-00002.safetensors",
+            "size": 3526688744
+          },
+          {
+            "name": "model.safetensors.index.json",
+            "size": 65448
+          },
+          {
+            "name": "preprocessor_config.json",
+            "size": 350
+          },
+          {
+            "name": "tokenizer.json",
+            "size": 7031645
+          },
+          {
+            "name": "tokenizer_config.json",
+            "size": 5702
+          },
+          {
+            "name": "vocab.json",
+            "size": 2776833
+          }
+        ],
+        "repo": "Qwen/Qwen2.5-VL-3B-Instruct",
+        "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3"
+      }
+    ],
+    "checkpoint_bytes": 7520892432,
+    "code_sha256": "bb17c542d7fa03b1559af49956a89ce607d77226c1a76e40a553e0bf40e25a5e",
+    "cpu_threads": 4,
+    "dataset": "kpurkayastha/OPRB",
+    "dataset_revision": "c7ab9fdf2bf33f297bba62e4842d3e5094d11ec2",
+    "device": "cuda",
+    "hardware": "Tesla T4",
+    "inference_only": true,
+    "max_pixels": 1003520,
+    "max_tokens": 2048,
+    "model": {
+      "assets": [
+        {
+          "files": [
+            "*.safetensors",
+            "*.json",
+            "*.jinja",
+            "*.txt",
+            "*.model"
+          ],
+          "repo": "Qwen/Qwen2.5-VL-3B-Instruct"
+        }
+      ],
+      "backend": "qwen",
+      "name": "Qwen2.5-VL-3B-Instruct",
+      "prompt": "Transcribe all text visible on this document page in natural reading order. Return only the transcription, without introductory text or explanations. Do not describe the page, and do not invent text that you cannot read.",
+      "size": "3B-class"
+    },
+    "model_id": "qwen25",
+    "packages": {
+      "paddleocr": "3.7.0",
+      "paddlex": "3.7.2",
+      "pillow": "12.0.0",
+      "rapidfuzz": "3.14.6",
+      "torch": "2.14.1+cu130",
+      "torchvision": "0.29.1+cu130",
+      "transformers": "5.17.0"
+    },
+    "page_ids": [
+      "nontext/Black_Ink__0p5pct__1.tar_1401.0052.gz_bigmainarxiv_9_ori",
+      "nontext/Black_Ink__0p5pct__1.tar_1401.0545.gz_ms_13_ori",
+      "nontext/Black_Ink__0p5pct__1.tar_1501.00511.gz_ksz_bubbles_21_ori",
+      "nontext/Black_Ink__1p0pct__10.tar_1401.6033.gz_unlocbox-note-006_10_ori",
+      "nontext/Black_Ink__1p0pct__10.tar_1401.6318.gz_article-v6.Jan.14_17_ori",
+      "nontext/Black_Ink__1p0pct__10.tar_1401.6441.gz_BF-vacuum-ArXiv_4_ori",
+      "nontext/Black_Ink__2p0pct__10.tar_1801.03991.gz_arxiv_10_ori",
+      "nontext/Black_Ink__2p0pct__100.tar_1506.08771.gz_EYM-jhep-final_10_ori",
+      "nontext/Black_Ink__2p0pct__100.tar_1605.09341.gz_KZ_scaling_final5_7_ori",
+      "nontext/Sim__11.tar_1801.04315.gz_free-choice-markings_4_ori",
+      "nontext/Sim__110.tar_1507.04314.gz_main_6_ori",
+      "nontext/Sim__110.tar_1507.04624.gz_grabowarxiv_10_ori",
+      "nontext/Through_Dust__0p5pct__105.tar_1804.06271.gz_Paper_KR_Brinkman_March18_18_ori",
+      "nontext/Through_Dust__0p5pct__105.tar_1804.06271.gz_Paper_KR_Brinkman_March18_21_ori",
+      "nontext/Through_Dust__0p5pct__105.tar_1804.06417.gz_ms_accepted_5_ori",
+      "nontext/Through_Dust__1p0pct__106.tar_1804.06601.gz_gthtwo20180418a_2_ori",
+      "nontext/Through_Dust__1p0pct__106.tar_1804.06620.gz_Makepaper_13_ori",
+      "nontext/Through_Dust__1p0pct__107.tar_1408.5362.gz_CRES_PRL_2014_revised_4_ori",
+      "nontext/Through_Dust__2p0pct__107.tar_1507.03211.gz_poschl_v7b_8_ori",
+      "nontext/Through_Dust__2p0pct__108.tar_1408.5575.gz_EPLarxiv_2_ori",
+      "nontext/Through_Dust__2p0pct__108.tar_1408.5816.gz_epsFinal_9_ori",
+      "nontext/Through_Stamp__110.tar_1804.08141.gz_hz_nnlops_20_ori",
+      "nontext/Through_Stamp__111.tar_1507.04885.gz_Barrier29Sep16_10_ori",
+      "nontext/Through_Stamp__111.tar_1507.05060.gz_ReturnCurrents_5_ori",
+      "nontext/White_Burnt__0p5pct__100.tar_1804.04141.gz_sfh_7_ori",
+      "nontext/White_Burnt__0p5pct__101.tar_1408.2075.gz_interpretvdWDF_1_ori",
+      "nontext/White_Burnt__0p5pct__101.tar_1506.09054.gz_reweightedl1REV_11_ori",
+      "nontext/White_Burnt__1p0pct__101.tar_1804.04736.gz_main_adaptivity_7_ori",
+      "nontext/White_Burnt__1p0pct__102.tar_1408.2701.gz_RMP_arxiv_2_20_ori",
+      "nontext/White_Burnt__1p0pct__102.tar_1507.00121.gz_paper_5_ori",
+      "nontext/White_Burnt__2p0pct__102.tar_1507.00504.gz_OTPAMI_6_ori",
+      "nontext/White_Burnt__2p0pct__102.tar_1606.00285.gz_robocup-symposium-2016_10_ori",
+      "nontext/White_Burnt__2p0pct__103.tar_1507.00767.gz_trgmc_10_ori",
+      "nontext/White_Whitener__0p5pct__103.tar_1705.05407.gz_hakim-juno-Vlasov-Maxwell_34_ori",
+      "nontext/White_Whitener__0p5pct__103.tar_1705.05513.gz_webrepsarxiv_7_ori",
+      "nontext/White_Whitener__0p5pct__103.tar_1804.05210.gz_MagnetoHydro14moment_2018_v10_14_ori",
+      "nontext/White_Whitener__1p0pct__104.tar_1507.01402.gz_arxiv_submit_Jul15_7_ori",
+      "nontext/White_Whitener__1p0pct__104.tar_1507.01610.gz_OU_current3__16_ori",
+      "nontext/White_Whitener__1p0pct__104.tar_1606.00977.gz_ms_2_ori",
+      "nontext/White_Whitener__2p0pct__105.tar_1408.4318.gz_prdlambda_13_ori",
+      "nontext/White_Whitener__2p0pct__105.tar_1408.4340.gz_lyman-jcap_6_ori",
+      "nontext/White_Whitener__2p0pct__105.tar_1606.01307.gz_writeup_12_ori",
+      "text/Black_Ink__0p5pct__1.tar_1401.0376.gz__arXiv_representative_15_ori",
+      "text/Black_Ink__0p5pct__1.tar_1601.00063.gz_ExpDecayAnosov3Dim_Resubmit__30_ori",
+      "text/Black_Ink__0p5pct__1.tar_1601.00101.gz_geometric_properties-JTOPv2_10_ori",
+      "text/Black_Ink__1p0pct__1.tar_1801.00272.gz_evap_bh_gp_6_ori",
+      "text/Black_Ink__1p0pct__10.tar_1401.6508.gz_spdy_tr_14_ori",
+      "text/Black_Ink__1p0pct__10.tar_1701.04052.gz_ietcom_2017_5_ori",
+      "text/Black_Ink__2p0pct__10.tar_1801.03968.gz_arxivSubmission_43_ori",
+      "text/Black_Ink__2p0pct__100.tar_1506.08571.gz_refinement20150628mb_63_ori",
+      "text/Black_Ink__2p0pct__100.tar_1506.08766.gz_QFG_JST_26_ori",
+      "text/Sim__110.tar_1408.6835.gz_nonsimplylaced_revised_2_ori",
+      "text/Sim__110.tar_1606.03844.gz_llda_arxiv_v3_9_ori",
+      "text/Sim__110.tar_1705.08221.gz_pozzi17_4_ori",
+      "text/Through_Dust__0p5pct__105.tar_1804.06376.gz_HD-instanton_15_ori",
+      "text/Through_Dust__0p5pct__106.tar_1507.02350.gz_planar-nocom_20_ori",
+      "text/Through_Dust__0p5pct__106.tar_1606.02149.gz_singlino_2_ori",
+      "text/Through_Dust__1p0pct__107.tar_1408.5259.gz_geo_sli_110922_grqc_3_ori",
+      "text/Through_Dust__1p0pct__107.tar_1507.03028.gz_fbc3_8_ori",
+      "text/Through_Dust__1p0pct__107.tar_1507.03063.gz_ic-experiment-design-2015_17_ori",
+      "text/Through_Dust__2p0pct__107.tar_1606.02209.gz_bhq_irred_oseledets_2017_13_ori",
+      "text/Through_Dust__2p0pct__107.tar_1606.02629.gz_PRST-ECLASSgender-v9_7_ori",
+      "text/Through_Dust__2p0pct__108.tar_1408.5773.gz_ahepFinal_21_ori",
+      "text/Through_Stamp__110.tar_1705.08343.gz_nonzerocoeff_21_ori",
+      "text/Through_Stamp__110.tar_1804.08157.gz_Hybrid_29_ori",
+      "text/Through_Stamp__111.tar_1409.0578.gz_SLF3.0_18_ori",
+      "text/White_Burnt__0p5pct__100.tar_1705.04102.gz_Paper_arXiv_4_ori",
+      "text/White_Burnt__0p5pct__100.tar_1804.04350.gz_singleshockdec_27_ori",
+      "text/White_Burnt__0p5pct__101.tar_1408.1804.gz_ttsliverv6_3_ori",
+      "text/White_Burnt__1p0pct__101.tar_1705.04564.gz_LatOpenLMCS1_18_ori",
+      "text/White_Burnt__1p0pct__101.tar_1804.04777.gz_Survey_of_BF_0312_19_ori",
+      "text/White_Burnt__1p0pct__102.tar_1408.2666.gz_rel_Landau_damping_v2_24_ori",
+      "text/White_Burnt__2p0pct__102.tar_1804.04872.gz_SHB_11_ori",
+      "text/White_Burnt__2p0pct__102.tar_1804.05082.gz_main_1_ori",
+      "text/White_Burnt__2p0pct__103.tar_1507.00644.gz_cmm-arxiv_3_ori",
+      "text/White_Whitener__0p5pct__103.tar_1606.00648.gz_cosine_space_12_ori",
+      "text/White_Whitener__0p5pct__103.tar_1705.05587.gz_Draft_coordination_noisy_channel_bib_4_ori",
+      "text/White_Whitener__0p5pct__103.tar_1705.05618.gz_HPFR_28_ori",
+      "text/White_Whitener__1p0pct__104.tar_1507.01565.gz_Maximum_points_v3_7_ori",
+      "text/White_Whitener__1p0pct__104.tar_1606.00924.gz_CIMP-D-15-00804R2_29_ori",
+      "text/White_Whitener__1p0pct__104.tar_1804.06046.gz_ms_GRB140629A_180409_6_ori",
+      "text/White_Whitener__2p0pct__105.tar_1408.4319.gz_HLS-Crelle_Final_arxiv_12_ori",
+      "text/White_Whitener__2p0pct__105.tar_1507.01868.gz_revision1_6_ori",
+      "text/White_Whitener__2p0pct__105.tar_1804.06097.gz_num_p_t,x__0_ori"
+    ],
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "precision": "BF16",
+    "python": "3.13.16",
+    "qwen_nf4": false,
+    "seed": 42,
+    "selection": "pilot",
+    "split": "test"
+  }
+}

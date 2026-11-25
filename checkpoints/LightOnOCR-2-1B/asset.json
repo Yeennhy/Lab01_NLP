@@ -1,0 +1,42 @@
+{
+  "repo": "lightonai/LightOnOCR-2-1B",
+  "revision": "be7c41313c30e940fe5571de59e5fabc779e00c8",
+  "files": [
+    {
+      "name": "added_tokens.json",
+      "size": 707
+    },
+    {
+      "name": "chat_template.jinja",
+      "size": 720
+    },
+    {
+      "name": "config.json",
+      "size": 2363
+    },
+    {
+      "name": "generation_config.json",
+      "size": 219
+    },
+    {
+      "name": "model.safetensors",
+      "size": 2011367489
+    },
+    {
+      "name": "processor_config.json",
+      "size": 1023
+    },
+    {
+      "name": "special_tokens_map.json",
+      "size": 613
+    },
+    {
+      "name": "tokenizer.json",
+      "size": 11422822
+    },
+    {
+      "name": "tokenizer_config.json",
+      "size": 5562
+    }
+  ]
+}

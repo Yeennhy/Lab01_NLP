@@ -1,0 +1,54 @@
+{
+  "repo": "PaddlePaddle/PaddleOCR-VL-1.6",
+  "revision": "132c45f52c0a26ed5a6b2f6bd8e3985794cc27dd",
+  "files": [
+    {
+      "name": "added_tokens.json",
+      "size": 25381
+    },
+    {
+      "name": "chat_template.jinja",
+      "size": 1474
+    },
+    {
+      "name": "config.json",
+      "size": 2059
+    },
+    {
+      "name": "generation_config.json",
+      "size": 133
+    },
+    {
+      "name": "inference.yml",
+      "size": 43
+    },
+    {
+      "name": "model.safetensors",
+      "size": 1917255968
+    },
+    {
+      "name": "preprocessor_config.json",
+      "size": 641
+    },
+    {
+      "name": "processor_config.json",
+      "size": 137
+    },
+    {
+      "name": "special_tokens_map.json",
+      "size": 1151
+    },
+    {
+      "name": "tokenizer.json",
+      "size": 11189060
+    },
+    {
+      "name": "tokenizer.model",
+      "size": 1614363
+    },
+    {
+      "name": "tokenizer_config.json",
+      "size": 186947
+    }
+  ]
+}

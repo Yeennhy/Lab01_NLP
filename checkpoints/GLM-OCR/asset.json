@@ -1,0 +1,38 @@
+{
+  "repo": "zai-org/GLM-OCR",
+  "revision": "2e85a62840ccac27daa451df36c736c4636b8628",
+  "files": [
+    {
+      "name": "chat_template.jinja",
+      "size": 4606
+    },
+    {
+      "name": "config.json",
+      "size": 1737
+    },
+    {
+      "name": "generation_config.json",
+      "size": 165
+    },
+    {
+      "name": "model.safetensors",
+      "size": 2650579464
+    },
+    {
+      "name": "preprocessor_config.json",
+      "size": 367
+    },
+    {
+      "name": "processor_config.json",
+      "size": 1334
+    },
+    {
+      "name": "tokenizer.json",
+      "size": 6838609
+    },
+    {
+      "name": "tokenizer_config.json",
+      "size": 1138
+    }
+  ]
+}

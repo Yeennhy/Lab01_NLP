@@ -1,0 +1,22 @@
+{
+  "repo": "PaddlePaddle/PP-DocLayoutV3_safetensors",
+  "revision": "e4f489dc536556fc1be02b973ba06756e0d4a2ac",
+  "files": [
+    {
+      "name": "config.json",
+      "size": 2460
+    },
+    {
+      "name": "inference.yml",
+      "size": 1482
+    },
+    {
+      "name": "model.safetensors",
+      "size": 133270468
+    },
+    {
+      "name": "preprocessor_config.json",
+      "size": 575
+    }
+  ]
+}

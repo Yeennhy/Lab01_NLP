@@ -1,0 +1,6 @@
+-r base.txt
+transformers==5.17.0
+accelerate==1.15.0
+sentencepiece>=0.2.0,<1
+paddleocr[doc-parser]==3.7.0
+paddlex==3.7.2

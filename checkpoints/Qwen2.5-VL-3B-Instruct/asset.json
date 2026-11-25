@@ -1,0 +1,50 @@
+{
+  "repo": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+  "files": [
+    {
+      "name": "chat_template.json",
+      "size": 1050
+    },
+    {
+      "name": "config.json",
+      "size": 1373
+    },
+    {
+      "name": "generation_config.json",
+      "size": 216
+    },
+    {
+      "name": "merges.txt",
+      "size": 1671839
+    },
+    {
+      "name": "model-00001-of-00002.safetensors",
+      "size": 3982649232
+    },
+    {
+      "name": "model-00002-of-00002.safetensors",
+      "size": 3526688744
+    },
+    {
+      "name": "model.safetensors.index.json",
+      "size": 65448
+    },
+    {
+      "name": "preprocessor_config.json",
+      "size": 350
+    },
+    {
+      "name": "tokenizer.json",
+      "size": 7031645
+    },
+    {
+      "name": "tokenizer_config.json",
+      "size": 5702
+    },
+    {
+      "name": "vocab.json",
+      "size": 2776833
+    }
+  ]
+}

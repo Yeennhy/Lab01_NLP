@@ -1,0 +1,14 @@
+{
+  "repo": "PaddlePaddle/PP-OCRv6_small_rec_onnx",
+  "revision": "b8f84f0b80c529de40b4fbb3544b84fa7233a513",
+  "files": [
+    {
+      "name": "inference.onnx",
+      "size": 21159378
+    },
+    {
+      "name": "inference.yml",
+      "size": 150579
+    }
+  ]
+}

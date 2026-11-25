@@ -1,0 +1,34 @@
+{
+  "repo": "stepfun-ai/GOT-OCR-2.0-hf",
+  "revision": "d3017ef2c2c1395888c8d635c5e0508bcb0ac78d",
+  "files": [
+    {
+      "name": "config.json",
+      "size": 608
+    },
+    {
+      "name": "generation_config.json",
+      "size": 74
+    },
+    {
+      "name": "model.safetensors",
+      "size": 1121114488
+    },
+    {
+      "name": "preprocessor_config.json",
+      "size": 439
+    },
+    {
+      "name": "special_tokens_map.json",
+      "size": 213
+    },
+    {
+      "name": "tokenizer.json",
+      "size": 18702549
+    },
+    {
+      "name": "tokenizer_config.json",
+      "size": 39228
+    }
+  ]
+}

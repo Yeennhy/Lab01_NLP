@@ -1,0 +1,14 @@
+{
+  "repo": "PaddlePaddle/PP-OCRv5_mobile_det_onnx",
+  "revision": "e6f4fa85f00e168c862bc462aebca69eef9b3d3d",
+  "files": [
+    {
+      "name": "inference.onnx",
+      "size": 4826518
+    },
+    {
+      "name": "inference.yml",
+      "size": 903
+    }
+  ]
+}
