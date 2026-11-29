@@ -6,14 +6,7 @@ __pycache__/
 !/checkpoints/*/
 /checkpoints/*/*
 !/checkpoints/*/asset.json
-/runs/*
-!/runs/pilot/
-!/runs/pilot-cpu/
-!/runs/smoke/
-!/runs/smoke-qwen/
-!/runs/oprb-colab-source.zip
-!/runs/OPRB_LightOnOCR_Colab_Resume.ipynb
-!/runs/OPRB_LightOnOCR_Kaggle.py
+/runs/
 *.sqlite-journal
 *.sqlite-shm
 *.sqlite-wal

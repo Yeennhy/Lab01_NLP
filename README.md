@@ -1,6 +1,6 @@
 # OCR trên tài liệu bị che khuất với OPRB
 
-Project triển khai benchmark zero-shot theo [LabOCR.pdf](LabOCR.pdf) và [notebook Qwen mẫu](OPRB_Qwen2_5_VL_3B_Test_Evaluation.ipynb). Tập test gồm 9.000 trang tiếng Anh. Model nhận ảnh RGB bị che. Benchmark so bản chép với token ground truth của trang gốc theo thứ tự annotation. Các checkpoint đều pretrained. [OPRB dataset card](https://huggingface.co/datasets/kpurkayastha/OPRB)
+Project triển khai benchmark zero-shot theo [LabOCR.pdf](docs/LabOCR.pdf) và [notebook Qwen mẫu](docs/notebooks/OPRB_Qwen2_5_VL_3B_Test_Evaluation.ipynb). Tập test gồm 9.000 trang tiếng Anh. Model nhận ảnh RGB bị che. Benchmark so bản chép với token ground truth của trang gốc theo thứ tự annotation. Các checkpoint đều pretrained. [OPRB dataset card](https://huggingface.co/datasets/kpurkayastha/OPRB)
 
 ## Model
 
@@ -15,22 +15,21 @@ Project triển khai benchmark zero-shot theo [LabOCR.pdf](LabOCR.pdf) và [note
 | `pp6-medium` | PP-OCRv6 Medium, 34,5M | Mở rộng để đo chi phí và độ chính xác giữa hai kích cỡ cùng thế hệ. [PaddlePaddle PP-OCRv6](https://huggingface.co/blog/PaddlePaddle/pp-ocrv6) |
 | `paddle-vl` | PaddleOCR-VL-1.6, 0,9B + PP-DocLayoutV3 | Mở rộng để thử layout detector và nhận dạng từng khối theo thứ tự đọc của pipeline. [Hướng dẫn chính thức](https://www.paddleocr.ai/main/en/version3.x/pipeline_usage/PaddleOCR-VL.html) |
 
-**Sáu model mặc định** là sáu dòng đầu. Hai model cuối phục vụ phân tích bổ sung. Bộ chạy giữ PP-OCRv5 để đối chiếu với v6 và dành lượt chạy VLM mới cho GLM-OCR thay vị trí EasyOCR. EasyOCR vẫn có giá trị nếu báo cáo cần một pipeline độc lập với Paddle; tài liệu EasyOCR mô tả CRAFT kết hợp CRNN. [EasyOCR](https://github.com/JaidedAI/EasyOCR)
+Báo cáo cuối so sánh **PP-OCRv6 Small, PP-OCRv5 Mobile, LightOnOCR-2-1B, Qwen2.5-VL-3B-Instruct và GLM-OCR**. Các model khác dùng cho lượt kiểm tra hoặc phân tích bổ sung. [Ghi chú chọn mô hình](docs/model-selection.md)
 
-**Năm ứng viên mới** gồm PP-OCRv6 Small, PP-OCRv6 Medium, GLM-OCR, PaddleOCR-VL-1.6 và Qwen3.5-2B. Qwen3.5-2B là ứng viên VLM tổng quát nếu muốn so sánh thêm hai thế hệ Qwen. Model card của Qwen báo cáo OCRBench và OmniDocBench 1.5 cao hơn Qwen3-VL-2B. Tôi ưu tiên cặp PP-OCRv6 Small/Medium và giữ một Qwen trong lượt chạy này để dành ngân sách cho khác biệt giữa pipeline OCR và VLM. Các số do nhà phát hành báo cáo trên OmniDocBench, OlmOCR-Bench hoặc benchmark PP-OCR giúp chọn ứng viên. Kết quả OPRB quyết định thứ hạng cuối cùng. [Qwen3.5-2B](https://huggingface.co/Qwen/Qwen3.5-2B) · [PaddleOCR-VL-1.6](https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.6) · [LightOnOCR-2](https://huggingface.co/blog/lightonai/lightonocr-2)
+## Cấu trúc repository
 
-PaddleOCR-VL dùng bản 1.6 trong project. PP-OCRv5 Server có thể bổ sung nếu cần phân tích nội bộ riêng cho v5. Tesseract LSTM phù hợp nếu muốn thêm baseline OCR CPU cổ điển. SmolDocling hữu ích khi nghiên cứu cách trích văn bản từ DocTags, vốn cần thêm bước chuyển định dạng khi so với token GT. [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) · [Tesseract](https://github.com/tesseract-ocr/tesseract) · [SmolDocling](https://huggingface.co/docling-project/SmolDocling-256M-preview)
+| Thư mục | Nội dung |
+| --- | --- |
+| [docs/](docs/) | Đề LabOCR, notebook mẫu Qwen và ghi chú chọn mô hình |
+| [oprb/](oprb/) | Nạp dữ liệu, chạy benchmark, tính metric và xuất báo cáo |
+| [repro/](repro/) | Gói tái lập cho [Colab](repro/colab/), [Kaggle](repro/kaggle/) và [molab](repro/molab/) |
+| [results/pilot/](results/pilot/) | PDF và CSV tổng hợp của lượt pilot 84 trang |
+| [subsets/](subsets/) | Manifest 1.000 trang cho Qwen2.5-VL và GLM-OCR |
+| [checkpoints/](checkpoints/) | Metadata phiên bản của checkpoint |
+| [requirements/](requirements/) và [tests/](tests/) | Cấu hình môi trường và kiểm thử |
 
-## Cấu trúc
-
-```text
-oprb/                     Tải, ghép dữ liệu, inference, metric và báo cáo
-requirements/             Cấu hình Python cho Windows CPU và runtime chung
-data/archives/test/       Bốn archive công khai từ Hugging Face
-data/test/{text,nontext}/  Ảnh bị che và ground truth đã giải nén
-checkpoints/              Trọng số/tokenizer và asset.json có revision, kích cỡ
-runs/<run>/               SQLite theo model, CSV/PNG/PDF và results.zip
-```
+Các lệnh tải và chạy tạo dữ liệu trong `data/`, trọng số trong `checkpoints/` và SQLite, CSV, biểu đồ trong `runs/`. [Lịch sử kết quả smoke và pilot](https://github.com/Yeennhy/Lab01_NLP/tree/687bd7e9bdafbdc6a09931929aad55c3e11b328e/runs)
 
 ## Chạy trên Windows
 
@@ -81,11 +80,11 @@ Chạy `python -m oprb.report runs/full` để xuất báo cáo A4 ba trang theo
 
 ## Kết quả kiểm tra tại máy
 
-Tất cả tám model đã chạy ngoại tuyến trên hai trang OPRB, mỗi vùng một trang. [Lượt chạy chung cho bảy model](runs/smoke/results.zip) đặt giới hạn 260.000 pixel đầu vào và 12 token cho mỗi lượt sinh. [Lượt Qwen2.5-VL](runs/smoke-qwen/results.zip) dùng cùng hai trang với 12.544 pixel đầu vào, một token và BF16 để kiểm tra tương thích CPU. Những giới hạn này phục vụ smoke test. Báo cáo thực nghiệm cần chạy profile `full` với ngân sách chính thức và cùng thiết bị khi muốn đối chiếu latency.
+Tất cả tám model đã chạy ngoại tuyến trên hai trang OPRB, mỗi vùng một trang. [Lượt chạy chung cho bảy model](https://github.com/Yeennhy/Lab01_NLP/blob/687bd7e9bdafbdc6a09931929aad55c3e11b328e/runs/smoke/results.zip) đặt giới hạn 260.000 pixel đầu vào và 12 token cho mỗi lượt sinh. [Lượt Qwen2.5-VL](https://github.com/Yeennhy/Lab01_NLP/blob/687bd7e9bdafbdc6a09931929aad55c3e11b328e/runs/smoke-qwen/results.zip) dùng cùng hai trang với 12.544 pixel đầu vào, một token và BF16 để kiểm tra tương thích CPU. Những giới hạn này phục vụ smoke test. Báo cáo thực nghiệm cần chạy profile `full` với ngân sách chính thức và cùng thiết bị khi muốn đối chiếu latency.
 
-## Pilot đã gộp trong `runs/pilot`
+## Kết quả pilot
 
-Lượt pilot dùng 84 trang, gồm 42 `text` và 42 `nontext`, với seed 42, giới hạn 1.003.520 pixel/trang và 2.048 token cho mỗi lượt sinh. Bản pilot lưu trong Git ghi lại hai pipeline PP-OCR trên Windows CPU, cùng Qwen2.5-VL và GLM-OCR trên Tesla T4. LightOnOCR-2-1B cũng đã hoàn thành pilot trên RTX PRO 6000 Blackwell. [PDF pilot trong Git](runs/pilot/export/report.pdf) · [CSV tổng hợp](runs/pilot/export/summary_overall.csv) · [ZIP kết quả](runs/pilot/results.zip)
+Lượt pilot dùng 84 trang, gồm 42 `text` và 42 `nontext`, với seed 42, giới hạn 1.003.520 pixel/trang và 2.048 token cho mỗi lượt sinh. Bản pilot lưu trong Git ghi lại hai pipeline PP-OCR trên Windows CPU, cùng Qwen2.5-VL và GLM-OCR trên Tesla T4. LightOnOCR-2-1B cũng đã hoàn thành pilot trên RTX PRO 6000 Blackwell. [PDF pilot trong Git](results/pilot/report.pdf) · [CSV tổng hợp](results/pilot/summary_overall.csv) · [ZIP kết quả gốc](https://github.com/Yeennhy/Lab01_NLP/blob/687bd7e9bdafbdc6a09931929aad55c3e11b328e/runs/pilot/results.zip)
 
 ## Tái lập cấu hình trong báo cáo cuối
 
@@ -107,4 +106,4 @@ python -m oprb.subset --models glm --output runs/subset1000
 
 Nếu LightOnOCR dừng ở nhóm ảnh 1×1, chạy lại cùng lệnh và thư mục để tiếp tục với các trang chưa thử. Khi thấy `9000/9000 attempted`, SQLite đã ghi đủ cả các trang lỗi và các trang thành công.
 
-Các gói molab đã dùng gồm [LightOnOCR full](runs/oprb-molab-lighton-drive.zip) và [Qwen/GLM trên 1.000 trang](runs/oprb-molab-gpu1000-drive.zip). [Launcher molab](runs/OPRB_LightOnOCR_Molab_Full.py) có hỗ trợ sao lưu checkpoint sang Google Drive.
+Các gói molab đã dùng gồm [LightOnOCR full](repro/molab/oprb-molab-lighton-drive.zip) và [Qwen/GLM trên 1.000 trang](repro/molab/oprb-molab-gpu1000-drive.zip). [Launcher molab](repro/molab/OPRB_LightOnOCR_Molab_Full.py) có hỗ trợ sao lưu checkpoint sang Google Drive.
