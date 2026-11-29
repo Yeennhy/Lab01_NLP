@@ -85,15 +85,26 @@ Tất cả tám model đã chạy ngoại tuyến trên hai trang OPRB, mỗi v�
 
 ## Pilot đã gộp trong `runs/pilot`
 
-Pilot hiện có PP-OCRv5 Mobile và PP-OCRv6 Small trên Windows CPU, cùng Qwen2.5-VL và GLM-OCR trên Tesla T4. Cả bốn hoàn thành cùng 84 trang, gồm 42 `text` và 42 `nontext`, với seed 42, giới hạn 1.003.520 pixel/trang và 2.048 token cho mỗi lượt sinh. Phiên bản dataset, ground truth và mã benchmark khớp nhau. [PDF so sánh](runs/pilot/export/report.pdf) · [CSV tổng hợp](runs/pilot/export/summary_overall.csv) · [ZIP kết quả](runs/pilot/results.zip)
+Lượt pilot dùng 84 trang, gồm 42 `text` và 42 `nontext`, với seed 42, giới hạn 1.003.520 pixel/trang và 2.048 token cho mỗi lượt sinh. Bản pilot lưu trong Git ghi lại hai pipeline PP-OCR trên Windows CPU, cùng Qwen2.5-VL và GLM-OCR trên Tesla T4. LightOnOCR-2-1B cũng đã hoàn thành pilot trên RTX PRO 6000 Blackwell. [PDF pilot trong Git](runs/pilot/export/report.pdf) · [CSV tổng hợp](runs/pilot/export/summary_overall.csv) · [ZIP kết quả](runs/pilot/results.zip)
 
-Model tiếp theo là LightOnOCR-2-1B. Trong phiên Colab có project và dữ liệu OPRB, chạy từ `/content/oprb-project`.
+## Tái lập cấu hình trong báo cáo cuối
 
-```bash
-python -m oprb.download models --models lighton
-python -m oprb.benchmark --mode pilot --models lighton --device cuda --seed 42 --output runs/pilot
+PP-OCRv6 Small, PP-OCRv5 Mobile và LightOnOCR-2-1B đã thử đủ 9.000 trang. Qwen2.5-VL và GLM-OCR dùng danh sách 1.000 trang cố định trong [manifest](subsets/oprb-1000.json). LightOnOCR xử lý được 8.995 trang, với 5 ảnh 1×1 pixel báo lỗi. Một ảnh lỗi nằm trong manifest, nên bảng so sánh năm mô hình dùng 999 trang thành công chung.
+
+Sau khi cài môi trường và tải dữ liệu theo hướng dẫn trên, chạy hai pipeline PP-OCR trên Windows.
+
+```powershell
+.\.venv\Scripts\python.exe -m oprb.benchmark --mode full --models pp6-small pp5-mobile --device cpu --cpu-threads 4 --seed 42 --output runs/full
 ```
 
-Tải `runs/pilot/lighton.sqlite` từ Colab về `runs/pilot` trên Windows, rồi chạy `.\.venv\Scripts\python.exe -m oprb.report runs/pilot` để cập nhật bảng so sánh.
+Trên GPU hỗ trợ BF16, dùng cấu hình sau để chạy ba VLM.
 
-Lượt Qwen trên T4 ghi nhận BF16, trung bình 50,14 giây/trang và có 4 trang chạm giới hạn sinh. Trước khi chọn cấu hình Qwen để chạy full, có thể thử `--qwen-nf4` trên Colab với `bitsandbytes` và lưu vào thư mục riêng như `runs/qwen-nf4-smoke`. Đo lại latency và kiểm tra bản chép trước khi chốt cấu hình cho lượt pilot hoặc full. [Tài liệu bitsandbytes](https://huggingface.co/docs/transformers/quantization/bitsandbytes)
+```bash
+python -m oprb.benchmark --mode full --models lighton --device cuda --seed 42 --output runs/full-lighton-molab
+python -m oprb.subset --models qwen25 --output runs/subset1000
+python -m oprb.subset --models glm --output runs/subset1000
+```
+
+Nếu LightOnOCR dừng ở nhóm ảnh 1×1, chạy lại cùng lệnh và thư mục để tiếp tục với các trang chưa thử. Khi thấy `9000/9000 attempted`, SQLite đã ghi đủ cả các trang lỗi và các trang thành công.
+
+Các gói molab đã dùng gồm [LightOnOCR full](runs/oprb-molab-lighton-drive.zip) và [Qwen/GLM trên 1.000 trang](runs/oprb-molab-gpu1000-drive.zip). [Launcher molab](runs/OPRB_LightOnOCR_Molab_Full.py) có hỗ trợ sao lưu checkpoint sang Google Drive.
